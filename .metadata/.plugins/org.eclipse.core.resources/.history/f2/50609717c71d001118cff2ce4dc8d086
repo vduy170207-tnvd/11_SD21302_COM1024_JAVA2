@@ -1,0 +1,8 @@
+package slide1;
+
+public class Meo extends Animal {
+	public Meo(String name, int age) {
+		super(name,age);
+	}
+
+}

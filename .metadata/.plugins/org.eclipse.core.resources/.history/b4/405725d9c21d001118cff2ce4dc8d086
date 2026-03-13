@@ -1,0 +1,10 @@
+package slide1;
+
+public class mainmaytinh {
+	public static void main(String[] agrs) {
+		Maytinh maytinh= new Maytinh();
+		System.out.println(maytinh.tinhtong(4, 8));	
+		System.out.println(maytinh.tinhtong(3.5, 8));
+		System.out.println(maytinh.tinhtong(4, 8,10));
+	}
+}
