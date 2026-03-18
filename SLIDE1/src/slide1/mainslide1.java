@@ -15,8 +15,6 @@ public class mainslide1 {
 			for(Animal a1 : listAnimal) {
 			    a1.eat();
 			    a1.sleep();
-			    a1.
-
 			    if(a1 instanceof Dog d) {
 			        d.park();
 			    }

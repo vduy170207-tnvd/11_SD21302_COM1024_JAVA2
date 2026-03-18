@@ -7,7 +7,7 @@ public class Dog extends Animal {
 	public void park() {
 		System.out.println(name + " sủa: gâu gâu");
 	} 
-	@override
+	@Override
 	public void sound() {
 		System.out.println("chó sủa");
 	}
